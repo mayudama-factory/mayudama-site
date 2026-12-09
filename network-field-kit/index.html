@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1105812498519245">
+<title>Network Field Kit - iPhone・iPad・Android のネットワーク診断アプリ</title>
+<meta name="description" content="現場で「どこで詰まっているか」をすぐ確かめられる。Ping・DNS・速度測定・LAN 探索などを iPhone・iPad・Android の端末だけで。回線の切り分けから記録・報告まで行えるネットワーク診断アプリです。">
+<link rel="canonical" href="https://mayudama.app/network-field-kit/">
+<link rel="alternate" hreflang="ja" href="https://mayudama.app/network-field-kit/">
+<link rel="alternate" hreflang="en" href="https://mayudama.app/network-field-kit/en/">
+<link rel="alternate" hreflang="x-default" href="https://mayudama.app/network-field-kit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mayudama Factory">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Network Field Kit - iPhone・iPad・Android のネットワーク診断アプリ">
+<meta property="og:description" content="Ping・DNS・速度測定・LAN 探索などを iPhone・iPad・Android の端末だけで。回線の切り分けから記録・報告まで。">
+<meta property="og:url" content="https://mayudama.app/network-field-kit/">
+<meta property="og:image" content="https://mayudama.app/network-field-kit/assets/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Network Field Kit - iPhone・iPad・Android のネットワーク診断アプリ">
+<meta name="twitter:description" content="Ping・DNS・速度測定・LAN 探索などを iPhone・iPad・Android の端末だけで。回線の切り分けから記録・報告まで。">
+<meta name="twitter:image" content="https://mayudama.app/network-field-kit/assets/ogp.jpg">
+<!--
+  App Store のマーケティング URL（全ローカリゼーション）がこのページを指す。英語版は en/。
+  Google Play のストアの掲載情報（ウェブサイト）にも、このページの URL（日本語は https://mayudama.app/network-field-kit/、英語は /en/）を使う。
+  スクリーンショットの差し替え：assets/shot-1.jpg 〜 shot-4.jpg（英語版は shot-en-N.jpg）を同じ名前で上書きし、alt を直す。
+  元：network-field-kit リポジトリの ios/docs/release/screenshots/<ja|en>/iphone-6.9/ の
+  01-home・04-traceroute・06-speed・07-lan（1320x2868）。書き出しは高さ 1104 の JPEG（508x1104、品質 80）。
+  OGP（assets/ogp.jpg・ogp-en.jpg）：~/development/releases/network-field-kit/store-shots/2.1.0/<ja|en-US>/header/header.png を
+  幅 1200 に縮め、1200x630 の中央に置いたもの。
+  バッジは公式のものを変えずに使う（色・形・縦横比。画面上の高さは 48px、周りの余白は高さの 1/4 以上）。
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<meta name="twitter:site" content="@MayudamaFactory">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="app-nfk">
+
+<header class="wrap site-header">
+  <nav class="crumbs" aria-label="サイト"><a class="brand" href="/"><svg viewBox="0 0 34 28" aria-hidden="true"><path d="M2 25 C 12 21, 22 15, 32 4" fill="none" stroke="#9A8F7C" stroke-width="1.5" stroke-linecap="round"/><circle cx="9" cy="18" r="5" fill="#F26B5B"/><circle cx="19" cy="14" r="4" fill="#2F5D8C"/><circle cx="28" cy="7.5" r="3.5" fill="#3E9B6B"/></svg><span>Mayudama Factory</span></a><span class="brand-sep" aria-hidden="true">/</span><a class="brand-app" href="/network-field-kit/">Network Field Kit</a></nav>
+  <nav class="site-nav" aria-label="ページ内">
+    <a href="#features">特長</a>
+    <a href="#pricing">料金</a>
+    <a href="#faq">よくある質問</a>
+    <a class="lang-switch" href="en/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap lp-hero">
+    <div class="lp-hero-text">
+      <div class="app-id">
+        <img src="icon.png" width="88" height="88" alt="Network Field Kit のアイコン">
+        <h1>Network Field Kit</h1>
+      </div>
+      <p class="catch">Ping・DNS・速度・LAN の診断</p>
+      <p class="tagline">現場で「どこで詰まっているか」を、<br>すぐ確かめる。</p>
+      <p class="lead">Network Field Kit は、iPhone・iPad・Android の端末だけで回線の切り分け・記録・報告まで行えるネットワーク診断アプリです。診断機能は無料で、回数の制限もありません。</p>
+      <div class="badges">
+        <a href="https://apps.apple.com/jp/app/id6829382284"><img src="assets/badges/app-store-ja.svg" width="131" height="48" alt="App Store からダウンロード"></a>
+        <a href="https://play.google.com/store/apps/details?id=app.mayudama.networkfieldkit&amp;hl=ja"><img src="assets/badges/google-play-ja.png" width="163" height="63" alt="Google Play で手に入れよう"></a>
+      </div>
+      <ul class="chips platforms" aria-label="対応している端末">
+        <li class="chip">iOS</li>
+        <li class="chip">Android</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <img src="assets/shot-1.jpg" width="508" height="1104" alt="ホーム画面（接続の状態とクイック診断）">
+      <img src="assets/shot-2.jpg" width="508" height="1104" alt="Traceroute の画面">
+      <img src="assets/shot-3.jpg" width="508" height="1104" loading="lazy" alt="速度測定の画面">
+      <img src="assets/shot-4.jpg" width="508" height="1104" loading="lazy" alt="LAN 機器探索の画面">
+    </div>
+  </section>
+
+  <section id="features" class="band-white" aria-labelledby="features-title">
+    <div class="wrap lp-section">
+      <h2 id="features-title" class="section-title">特長</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="num">01</span>
+          <h3>クイック診断で、詰まりどころがわかる</h3>
+          <p>リンク → ゲートウェイへの Ping → DNS → インターネット到達性を順に調べ、どこで止まっているかを要約します。まず何を疑えばよいかが、ひと目でわかります。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02</span>
+          <h3>現場で使うツールをひとまとめに</h3>
+          <p>Ping／TCP Ping、Traceroute／MTR、Path MTU、DNS（レコード種別・リゾルバ比較・DNSSEC）、DoH／DoT、TLS 証明書、HTTP 応答、WHOIS、NTP の時刻のずれ、速度測定、遅延品質、iperf3 まで。IPv4／IPv6 を選んで測れます（速度測定・遅延品質・Ping・TCP Ping・Traceroute・HTTP 応答・TLS 証明書など）。結果には、実際に使った IP の種類と接続先を表示します。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03</span>
+          <h3>LAN の機器を見つけて、調べる</h3>
+          <p>同じネットワークの機器を探して一覧にします。機器には名前を付けられます。iOS では、取得できた MAC アドレスからメーカー（OUI）も表示します（Android は他の機器の MAC アドレスを取得できないため、メーカーは表示しません）。ポートスキャン、サブネット計算、SNMP walk、Wi-Fi のウォークテストも。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04</span>
+          <h3>テストプランで、受け入れ確認を</h3>
+          <p>Ping・DNS・速度測定など複数の手順を並べて順に実行し、合否の一覧にまとめます。結果は PDF にして、そのまま報告に使えます。</p>
+        </div>
+        <div class="feature">
+          <span class="num">05</span>
+          <h3>記録して、あとから見返す</h3>
+          <p>定期監視で回線の断を記録し、履歴とブックマークから同じ診断をすぐやり直せます。診断レポートの作成や、ショートカットからの実行にも対応しています。</p>
+        </div>
+        <div class="feature">
+          <span class="num">06</span>
+          <h3>自前のサーバーなし</h3>
+          <p>運営側のサーバーは持たず、診断結果を開発者が集めることはありません。速度測定は Cloudflare で行い、測定の前に同意をお聞きします。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="wrap lp-section" aria-labelledby="pricing-title">
+    <h2 id="pricing-title" class="section-title">料金</h2>
+    <div class="price-grid">
+      <div class="price-card">
+        <p class="label">無料</p>
+        <p>診断機能はすべて無料で、回数の制限もありません。無料版は画面下部にバナー広告が表示されます（測定中は表示しません）。</p>
+      </div>
+      <div class="price-card pro">
+        <p class="label">Pro（買い切り）</p>
+        <p>買い切りの「Pro」を購入すると、広告の非表示、結果の CSV／JSON 書き出し、診断レポートとテストプランの PDF（書き出し・共有・印刷）、履歴の件数無制限と検索、ブックマーク・テストプランの無制限の保存と同期（iOS は iCloud、Android は Google ドライブ）、機器の名前付けの保存、ホーム画面のウィジェット（ロック画面のウィジェットは iOS のみ）が使えます。価格は App Store・Google Play でご確認ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap lp-section" style="padding-top:0" aria-labelledby="faq-title">
+    <h2 id="faq-title" class="section-title">よくある質問</h2>
+    <div class="faq">
+      <details open>
+        <summary>どの端末で使えますか？</summary>
+        <p>iOS 18 以上の iPhone、iPadOS 18 以上の iPad、Android 10 以上のスマートフォン・タブレットで使えます。</p>
+      </details>
+      <details>
+        <summary>アカウントの登録は要りますか？</summary>
+        <p>要りません。インストールしてすぐに使えます。Pro の同期は任意で、iOS ではご自身の iCloud、Android ではご自身の Google ドライブ（このアプリ専用の領域だけ）を使います。</p>
+      </details>
+      <details>
+        <summary>Wi-Fi の名前（SSID）が表示されません。</summary>
+        <p>iOS・Android とも、SSID の取得に位置情報の許可（使用中のみ）が要ります。iOS は、端末の「設定」＞「プライバシーとセキュリティ」＞「位置情報サービス」で Network Field Kit を「このアプリの使用中のみ許可」にしてください。Android は、端末の「設定」の、このアプリの権限（位置情報）を許可し、端末の位置情報もオンにしてください（「おおよその位置」だけでは SSID を読めません）。位置情報は記録も送信もしません。</p>
+      </details>
+      <details>
+        <summary>この端末の MAC アドレスや、周りのアクセスポイントは見られますか？</summary>
+        <p>この端末自身の MAC アドレスと周辺のアクセスポイントは、iOS・Android のどちらの制限でも取得できません。同じ LAN の他の機器の MAC アドレスは、iOS では端末の ARP の情報から表示します。Android では取得できません。</p>
+      </details>
+      <details>
+        <summary>速度測定では、どこに通信しますか？</summary>
+        <p>Cloudflare の測定サーバーに通信します。IP アドレスと測定の通信が Cloudflare に届き、モバイル通信ではデータ量を多く使います。初めて測る前に、内容を説明して同意をお聞きします。</p>
+      </details>
+      <details>
+        <summary>問い合わせ先は？</summary>
+        <p>network-field-kit-support@mayudama.app へメールでお送りください。よくある質問は<a href="support/">サポート</a>のページにもあります。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-links"><a href="privacy/">プライバシーポリシー</a> ／ <a href="support/">サポート</a> ／ <a href="en/" hreflang="en" lang="en">English</a> ／ <a href="../">Mayudama Factory トップへ</a></p>
+    <p>お問い合わせ：network-field-kit-support@mayudama.app</p>
+    <p class="note">Apple および Apple ロゴは、米国その他の国で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。Google Play および Google Play ロゴは Google LLC の商標です。</p>
+    <p class="footer-x">X: <a href="https://x.com/MayudamaFactory" rel="me noopener" target="_blank">@MayudamaFactory</a></p>
+    <p>&copy; 2026 Mayudama Factory</p>
+  </div>
+</footer>
+
+</body>
+</html>

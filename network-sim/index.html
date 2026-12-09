@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1105812498519245">
+<title>ネットワーク構築シミュレータ - Cisco 風 CLI で学ぶ L2／L3 の演習ソフト</title>
+<meta name="description" content="L2／L3 のネットワークを Cisco 風の CLI で設定して学ぶ、演習ソフトです。Windows・Mac 向け。インストール不要で、無償で使えます。">
+<link rel="canonical" href="https://mayudama.app/network-sim/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mayudama Factory">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ネットワーク構築シミュレータ - Cisco 風 CLI で学ぶ L2／L3 の演習ソフト">
+<meta property="og:description" content="L2／L3 のネットワークを Cisco 風の CLI で設定して学ぶ、演習ソフト。Windows・Mac 向け。インストール不要・無償。">
+<meta property="og:url" content="https://mayudama.app/network-sim/">
+<meta property="og:image" content="https://mayudama.app/brand/og/ogp-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ネットワーク構築シミュレータ - Cisco 風 CLI で学ぶ L2／L3 の演習ソフト">
+<meta name="twitter:description" content="L2／L3 のネットワークを Cisco 風の CLI で設定して学ぶ、演習ソフト。Windows・Mac 向け。インストール不要・無償。">
+<meta name="twitter:image" content="https://mayudama.app/brand/og/ogp-1200x630.png">
+<!--
+  差し替え手順
+  - 画面写真：network-sim/assets/shot-2〜6.jpg（すべて 1600x1000。shot-1 は外した）。「スクリーンイメージ」の <figure>。押すと /assets/lightbox.js のポップアップで開く（data-lightbox を付けた要素の中の a が対象）。
+    同じ名前で上書きするか、<img> の src・width・height・alt と <figcaption> を直す。画像を足したら <figure> を 1 つ足す（格子は 2 列・スマホ 1 列）。
+    実際のアプリの画面だけを使う（実在しない CLI の出力・画面は載せない）。アイコンは network-sim/icon.png。
+  - 版の表記（版の番号・公開日）は、「ダウンロード」の id="release-info" の 1 か所だけ。新しい版を出したらここを直す（zip の大きさの表記も合わせる）。
+    ほかに版を書くのは「お知らせ」（その版の公開の記録）だけ。お知らせは新しい版を先頭に書き、前の版は 1 行にして下に残す。
+  - ダウンロードのリンクは版なしの固定 URL（releases/latest/download/…）のまま。書き換えない。
+  - 「学べること」はテーマの一覧で、課題の番号は書かない（版で番号が変わっても直さずに済む）。課題が増えたら本数（「できること」の課題モードと「学べること」の 2 か所）とテーマを直す。
+  - 「スクリーンイメージ」の見出しの下に、開発中の画面である旨の注記（class="fine"）を置く。画像を差し替えても残す。
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<meta name="twitter:site" content="@MayudamaFactory">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/lightbox.js" defer></script>
+</head>
+<body class="app-netsim">
+
+<header class="wrap site-header">
+  <nav class="crumbs" aria-label="サイト"><a class="brand" href="/"><svg viewBox="0 0 34 28" aria-hidden="true"><path d="M2 25 C 12 21, 22 15, 32 4" fill="none" stroke="#9A8F7C" stroke-width="1.5" stroke-linecap="round"/><circle cx="9" cy="18" r="5" fill="#F26B5B"/><circle cx="19" cy="14" r="4" fill="#2F5D8C"/><circle cx="28" cy="7.5" r="3.5" fill="#3E9B6B"/></svg><span>Mayudama Factory</span></a><span class="brand-sep" aria-hidden="true">/</span><a class="brand-app" href="/network-sim/">ネットワーク構築シミュレータ</a></nav>
+</header>
+
+<main>
+  <section class="wrap lp-hero">
+    <div class="lp-hero-text">
+      <img class="ns-icon" src="icon.png" width="64" height="64" alt="ネットワーク構築シミュレータのアイコン">
+      <h1 class="tagline">ネットワーク構築<br>シミュレータ</h1>
+      <p class="lead">L2／L3 のネットワークを、Cisco 風の CLI で「組む → 壊れる → 直す」をくり返して学ぶ演習ソフトです。無償で、インストール不要。Windows と Mac で使えます。</p>
+      <ul class="chips platforms" aria-label="対応している端末">
+        <li class="chip">Windows</li>
+        <li class="chip">Mac</li>
+      </ul>
+      <div class="hero-actions"><a class="btn" href="#download">ダウンロード</a></div>
+    </div>
+  </section>
+
+  <section id="news" class="band-white" aria-labelledby="news-title">
+    <div class="wrap lp-section">
+      <h2 id="news-title" class="section-title">お知らせ</h2>
+      <p class="body-text"><strong>1.1.1 を公開しました（2026-11-23）</strong>。</p>
+      <ul class="spec-list">
+        <li>課題を学ぶ順に並べ替え、章を整理しました（L2 の基礎／ルーティングと LAN のサービス／外とつなぐ・拠点をつなぐ）。</li>
+        <li>「その他の機能」の章を新しく作り、管理アクセス・ゾーンベース FW・総仕上げ（守りと管理）をまとめました。</li>
+        <li>「管理アクセスを守る」を 2 本に分け、新しい課題「telnet から ssh へ（vty を守る）」を追加しました。全 21 本になりました。</li>
+        <li>解説などの中の課題番号を、課題の題名に直しました。</li>
+        <li>課題画面の上のバーで、題名が途中で切れる不具合を直しました。</li>
+      </ul>
+      <p class="body-text" style="margin-top:16px">1.1.0（2026-11-22）：LACP・スタック・GRE と IPsec に対応、課題を 3 本追加</p>
+      <p class="body-text" style="margin-top:16px">1.0.0（2026-11-20）：最初の正式版</p>
+    </div>
+  </section>
+
+  <section id="features" class="wrap lp-section" aria-labelledby="features-title">
+    <h2 id="features-title" class="section-title">できること</h2>
+    <div class="price-grid cols-2">
+      <div class="price-card">
+        <p class="label">課題モード</p>
+        <p>全 21 本の課題を順に解きます。本編 18 本と、その他の機能 3 本があります。流れは「組む → 採点 → 障害が起きる → 原因を調べて直す → 再採点」。ヒントは 3 段階で、見ないほど★が多くなります。課題ごとに、自分で読み進められる解説が付きます（別ウィンドウでも開けます）。</p>
+      </div>
+      <div class="price-card">
+        <p class="label">自由構成モード</p>
+        <p>機器を自由に置いて、好きな構成を組めます（最大 50 台）。保存と読み込みができ、保存した構成は一覧から名前の変更や削除もできます。「届かない原因」を診断するヒント機能も付いています。</p>
+      </div>
+      <div class="price-card">
+        <p class="label">本物らしい機器と CLI</p>
+        <p>機器は実機の前面に近い絵で描きます（RJ45 の口・SFP+・リンクランプ）。PC は Windows 風のコマンド（ipconfig・ping・tracert・nslookup・ssh・telnet）、スイッチとルータは Cisco 風の CLI（? ヘルプ・show・パイプ・複数行の貼り付け・設定の書き出しと読み込み）です。</p>
+      </div>
+      <div class="price-card">
+        <p class="label">中が見える</p>
+        <p>パケットのステップ実行（ヘッダの変化と、機器ごとの判断）、アドレス一覧、キャプチャ。障害試験では、ケーブルを抜く・電源を落とすなどを当て、通信が止まった秒数を測り、止まった理由を確かめられます。画面はライト・ダーク・システムの設定に合わせます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" class="band-white" aria-labelledby="screens-title">
+    <div class="wrap lp-section">
+      <h2 id="screens-title" class="section-title">スクリーンイメージ</h2>
+      <p class="fine">掲載している画面は開発中のものです。実際の画面とは異なることがあります。</p>
+      <div class="shot-grid" data-lightbox>
+        <figure class="shot-fig">
+          <a href="assets/shot-2.jpg"><img src="assets/shot-2.jpg" width="1600" height="1000" loading="lazy" alt="最初の課題の画面。スイッチの CLI で show vlan を実行し、VLAN の一覧が表示されている"></a>
+          <figcaption>スイッチの CLI。show vlan などの確認コマンドが使えます。</figcaption>
+        </figure>
+        <figure class="shot-fig">
+          <a href="assets/shot-3.jpg"><img src="assets/shot-3.jpg" width="1600" height="1000" loading="lazy" alt="パケットのステップ実行の画面。ヘッダの変化と、機器ごとの判断のログが表示されている"></a>
+          <figcaption>パケットのステップ実行。ヘッダの変化と、機器ごとの判断を追えます。</figcaption>
+        </figure>
+        <figure class="shot-fig">
+          <a href="assets/shot-4.jpg"><img src="assets/shot-4.jpg" width="1600" height="1000" loading="lazy" alt="総仕上げの課題の画面。要件定義書を読みながら、4 拠点のネットワークを組んでいく"></a>
+          <figcaption>総仕上げの課題。要件定義書を読んで 4 拠点を組みます。</figcaption>
+        </figure>
+        <figure class="shot-fig">
+          <a href="assets/shot-5.jpg"><img src="assets/shot-5.jpg" width="1600" height="1000" loading="lazy" alt="自由構成モードのダーク表示の画面。機器を置いてケーブルをつないでいる"></a>
+          <figcaption>自由構成モード（ダーク表示）。機器を置いて、自由に配線できます。</figcaption>
+        </figure>
+        <figure class="shot-fig">
+          <a href="assets/shot-6.jpg"><img src="assets/shot-6.jpg" width="1600" height="1000" loading="lazy" alt="OSPF で拠点をつなぐ課題の画面。障害試験の結果が表示されている"></a>
+          <figcaption>OSPF の課題と障害試験。通信が止まった時間を測り、理由を確かめます。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" class="wrap lp-section" aria-labelledby="topics-title">
+    <h2 id="topics-title" class="section-title">学べること</h2>
+    <p class="body-text">全 21 本の課題で、次のテーマを順に学びます。</p>
+    <ul class="chips topics" aria-label="学べるテーマ">
+      <li class="chip">VLAN</li>
+      <li class="chip">トランク</li>
+      <li class="chip">VLAN 間ルーティング</li>
+      <li class="chip">スタティックルート</li>
+      <li class="chip">STP</li>
+      <li class="chip">DHCP</li>
+      <li class="chip">VRRP</li>
+      <li class="chip">ACL</li>
+      <li class="chip">NAT</li>
+      <li class="chip">OSPF</li>
+      <li class="chip">BGP</li>
+      <li class="chip">telnet から ssh へ</li>
+      <li class="chip">管理アクセス</li>
+      <li class="chip">ゾーンベース FW</li>
+      <li class="chip">LACP</li>
+      <li class="chip">スタック</li>
+      <li class="chip">GRE・IPsec</li>
+      <li class="chip">総仕上げ 2 本</li>
+    </ul>
+    <p class="body-text" style="margin-top:16px">総仕上げの 2 本は、要件定義書を読み、機器を足しながら 4 拠点のネットワークを一から作ります。</p>
+  </section>
+
+  <section id="devices" class="band-white" aria-labelledby="devices-title">
+    <div class="wrap lp-section">
+      <h2 id="devices-title" class="section-title">扱える機器</h2>
+      <ul class="spec-list">
+        <li>PC</li>
+        <li>ハブ</li>
+        <li>L2 スイッチ（L2-24T4X）</li>
+        <li>L3 スイッチ（L3-24T6X）</li>
+        <li>ルータ（RT-8T2X）</li>
+        <li>サーバ（SV-1U：DHCP・Web・NTP・DNS・SNMP 監視）</li>
+        <li>ISP（インターネット回線）</li>
+        <li>広域イーサ（WAN-8G）</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="audience" class="wrap lp-section" aria-labelledby="audience-title">
+    <h2 id="audience-title" class="section-title">対象の人</h2>
+    <ul class="spec-list">
+      <li>L2／L3 を手を動かして学びたい人</li>
+      <li>社内研修の教材として使いたい人（会社の研修での利用も無償です）</li>
+    </ul>
+  </section>
+
+  <section id="download" class="band-white" aria-labelledby="download-title">
+    <div class="wrap lp-section">
+      <h2 id="download-title" class="section-title">ダウンロード</h2>
+      <div class="dl-buttons">
+        <div class="dl-item">
+          <a class="btn" href="https://github.com/mayudama-factory/network-sim-dist/releases/latest/download/network-sim-windows.zip">Windows 版をダウンロード</a>
+          <p class="dl-size">約 15 MB</p>
+        </div>
+        <div class="dl-item">
+          <a class="btn" href="https://github.com/mayudama-factory/network-sim-dist/releases/latest/download/network-sim-macos.zip">Mac 版をダウンロード</a>
+          <p class="dl-size">約 23 MB</p>
+        </div>
+      </div>
+      <p class="dl-note" id="release-info">版 1.1.1（2026-11-23 公開）</p>
+      <p class="dl-note"><a href="https://github.com/mayudama-factory/network-sim-dist/releases">リリース一覧</a></p>
+    </div>
+  </section>
+
+  <section id="requirements" class="wrap lp-section" aria-labelledby="requirements-title">
+    <h2 id="requirements-title" class="section-title">動作環境</h2>
+    <ul class="spec-list">
+      <li>Windows：Windows 10 以降（64 ビット）</li>
+      <li>Mac：macOS 12 以降（Apple シリコン・Intel の両対応）</li>
+    </ul>
+  </section>
+
+  <section id="howto" class="band-white" aria-labelledby="howto-title">
+    <div class="wrap lp-section">
+      <h2 id="howto-title" class="section-title">使い方と初回の警告</h2>
+      <p class="body-text">zip を<strong>展開してから</strong>、Windows は network_sim.exe、Mac は network_sim.app を起動します。zip の中を開いただけでは起動しません。インストールは不要です。</p>
+      <p class="body-text">このソフトには電子署名（Windows）・Apple の公証（Mac）がないため、初回起動時に警告が出ます。</p>
+      <ul class="spec-list">
+        <li>Windows：SmartScreen の画面で「詳細情報」→「実行」を選びます。</li>
+        <li>Windows 11 の一部の PC では、「スマート アプリ コントロール」がブロックすることがあります。</li>
+        <li>Mac：開き方は macOS の版で違います。同梱の README.txt を見てください。</li>
+      </ul>
+      <p class="body-text" style="margin-top:16px">会社の PC でセキュリティ製品が止める場合は、無理に回避せず、IT 部門に相談してください。</p>
+      <h3 class="sub-title">前の版から更新するとき</h3>
+      <ul class="spec-list">
+        <li>Mac：学習の記録は自動で引き継がれます。</li>
+        <li>Windows：記録のファイル（progress.json・layout.json・saves・course_saves）を新しいフォルダへコピーするか、前の版の上に上書きして展開します。詳しくは同梱の README.txt を見てください。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="terms" class="wrap lp-section" aria-labelledby="terms-title">
+    <h2 id="terms-title" class="section-title">利用条件</h2>
+    <ul class="spec-list">
+      <li>無償で使えます（個人の学習・会社の研修での利用を含みます）。</li>
+      <li>配布された zip を、中身を変えずにそのまま人に渡すのは自由です。改変したものの配布と販売はできません。</li>
+      <li>無保証です。このソフトを使ったことで生じた損害について、開発者は責任を負いません。</li>
+    </ul>
+    <p class="body-text" style="margin-top:16px">利用条件の正本は<a href="https://github.com/mayudama-factory/network-sim-dist">配布用リポジトリ</a>の README です。</p>
+    <p class="fine">Cisco・Catalyst など、このソフトに出てくる製品名・社名は各社の商標または登録商標です。このソフトは各社と関係がなく、各社の製品の動作を正確に再現するものではありません。</p>
+  </section>
+
+  <section id="contact" class="band" aria-labelledby="contact-title">
+    <div class="wrap about">
+      <div class="contact-card">
+        <h3 id="contact-title">お問い合わせ</h3>
+        <a class="mail" href="mailto:support@mayudama.app">support@mayudama.app</a>
+        <p>不具合やご意見の窓口です。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-links"><a href="../">Mayudama Factory トップへ</a></p>
+    <p class="footer-x">X: <a href="https://x.com/MayudamaFactory" rel="me noopener" target="_blank">@MayudamaFactory</a></p>
+    <p>&copy; 2026 Mayudama Factory</p>
+  </div>
+</footer>
+
+</body>
+</html>
