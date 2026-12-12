@@ -20,7 +20,7 @@
 </header>
 <main class="doc">
   <h1>Sukidane Privacy Policy</h1>
-  <p class="meta">Effective: October 3, 2026 / Last updated: November 9, 2026 / Provider: Mayudama Factory / <a href="../../privacy/">日本語</a></p>
+  <p class="meta">Effective: October 3, 2026 / Last updated: December 12, 2026 / Provider: Mayudama Factory / <a href="../../privacy/">日本語</a></p>
   <p>Mayudama Factory (&ldquo;we&rdquo;, &ldquo;us&rdquo;) provides &ldquo;Sukidane&rdquo; (the &ldquo;App&rdquo;), an RSS reader for Android, iOS, and Mac. This policy explains how information is handled in the App.</p>
   <p>The Mac version has no ads (Section 5 describes the Android and iOS versions). This page is a translation of the Japanese policy, with the addition of Section 9 for U.S. residents. If the two differ, the Japanese version applies, except that Section 9 applies as written to U.S. residents.</p>
 
@@ -39,6 +39,7 @@
     <li>Titles, summaries, image URLs, and publication times of fetched articles (not deleted automatically by default; in Settings you can delete articles older than 90 days, 180 days, or 1 year automatically; bookmarked articles are kept)</li>
     <li>Read records and bookmarks</li>
     <li>Records of articles you opened (reading history): for articles you tapped to open in the App, the URL, title, summary, site name, the time opened, and where it was opened (Home, preview, bookmarks, search, or Picks). The article body is not stored. Entries older than 180 days are deleted automatically. In Settings &gt; Reading history you can delete entries one by one or all at once</li>
+    <li>Records of articles you marked &ldquo;Not interested&rdquo; in Picks (article URL, title, summary, site name, and the date and time), and the order of articles in Picks</li>
     <li>Keyword filters and settings such as display and refresh options</li>
     <li>Site icons</li>
     <li>If you turn on sync, information used to renew Google authorization quietly (Android: the email address of the Google account you signed in with. iOS and Mac: Google authorization information, a refresh token. See Section 4)</li>
@@ -63,9 +64,11 @@
     <li>Bookmarks (article URL, title, summary, publisher name, image URL, publication time, time saved, and archived state)</li>
     <li>Read records (individual reads and &ldquo;mark all as read&rdquo;; about the last 90 days; shortened to 60 or 30 days if the file grows large)</li>
     <li>Reading history (article URL, title, summary, site name, time opened, and where it was opened). The device keeps 180 days, but only about the last 90 days are saved to Drive (the same period as read records; shortened if the file grows large). This lets other devices choose Picks articles from the same history</li>
-    <li>Some settings included in sync (article display format, mark as read on scroll, confirmation for &ldquo;mark all as read&rdquo;, and the action when removing a bookmark)</li>
+    <li>Articles you marked &ldquo;Not interested&rdquo; in Picks (article URL, title, summary, site name, and the date and time; about the last 180 days)</li>
+    <li>The order of articles in Picks (the last 6 sets: the time each set was created, a code identifying the device that created it, the version of the selection method, an identifier made from each article&rsquo;s URL, and its position, so that your other devices show the same articles)</li>
+    <li>Some settings included in sync (article display format &mdash; the default, &ldquo;All&rdquo; and bookmarks &mdash; mark as read on scroll, confirmation for &ldquo;mark all as read&rdquo;, the action when removing a bookmark, showing unread counts, and sharing read status between Picks and categories)</li>
   </ul>
-  <p>The following is not saved to Drive: fetched articles themselves (titles, summaries, images; except bookmarked articles), site icons, Picks calculation results (the record of recommended articles and the numeric vectors), notification settings (including &ldquo;always notify&rdquo; sites), per-device settings such as auto refresh, theme, text size, and swipe actions, and ad or purchase status.</p>
+  <p>The following is not saved to Drive: fetched articles themselves (titles, summaries, images; except bookmarked articles), site icons, Picks analysis results (the numeric vectors describing articles), the reasons articles were chosen, the checkmarks on Picks articles, notification settings (including &ldquo;always notify&rdquo; sites), per-device settings such as auto refresh, theme, text size, and swipe actions, and ad or purchase status.</p>
   <p>We commit to the following.</p>
   <ul>
     <li>The only permission used is access to the App&rsquo;s own data folder (drive.appdata). The App does not read or change any other file in your Drive. The app data folder is not shown in the Drive interface.</li>
@@ -119,6 +122,7 @@
   <h2>11. Changes to this policy</h2>
   <p>We may change this policy as needed. When we do, we will publish the change on this page and update the date.</p>
   <ul>
+    <li>December 12, 2026: Corrected the description of the information stored on the device and synced to Google Drive to match how the App actually works. Articles marked &ldquo;Not interested&rdquo; in Picks and the order of articles in Picks are synced (the earlier statement that the record of recommended articles is not saved to Drive was wrong). Also stated that the synced settings include showing unread counts, sharing read status between Picks and categories, and the display format for &ldquo;All&rdquo; and bookmarks.</li>
     <li>November 9, 2026: Added Section 14 for residents of Canada (how Canadian privacy law applies, Quebec, your rights, and where to complain).</li>
     <li>November 8, 2026: Added Section 13 for residents of the EEA, the United Kingdom, and Switzerland (controller, purposes and legal bases, recipients and international transfers, retention, your rights, supervisory authorities, and automated decision-making), and added a reference to it in Section 5.</li>
     <li>October 28, 2026: With Google Drive sync now available in the Mac version, revised the note on the Mac version at the top and added that the Mac version also stores the sync authorization information in the Keychain. Revised the description of the Keychain items removed when the App is reinstalled to match how the App actually works (including the iOS version). Added that, in the Mac version, data on the device may be included in Mac backups and may remain after the App is deleted. Also added the Mac built-in browser and the in-app web view used with &ldquo;Open in the preview pane&rdquo; to how articles are opened.</li>
