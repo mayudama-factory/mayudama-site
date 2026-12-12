@@ -22,30 +22,28 @@
   <h1>Sukidane — per gli editori</h1>
   <p class="meta">Informazioni sull’app lettore RSS “Sukidane” / Mayudama Factory ／ <a href="../../media/">日本語</a> ／ <a href="../../en/media/">English</a></p>
 
-  <p>Sukidane è un lettore RSS che funziona sul dispositivo del lettore. Non esiste un server di Sukidane: l’app recupera i feed direttamente dal dispositivo del lettore e conserva su quel dispositivo ciò che salva (e, se il lettore attiva la sincronizzazione, nel suo Google Drive).</p>
+  <p>Sukidane è un lettore RSS con cui gli utenti si abbonano ai feed RSS pubblicati dalle testate e li leggono sul proprio dispositivo. Per aiutare i nuovi utenti a iniziare, l’app propone un elenco di siti consigliati di cui è possibile leggere il feed RSS.</p>
 
-  <h2>Che cosa mostra l’app</h2>
+  <h2>Come l’app tratta i vostri contenuti</h2>
   <ul>
-    <li>Il titolo, un breve sommario e un’immagine in miniatura tratti dal vostro feed RSS/Atom pubblico, sempre accompagnati dal nome e dall’icona del vostro sito. Toccando una voce si apre l’articolo originale sul vostro sito.</li>
-    <li>Non mostriamo né conserviamo mai il testo integrale di un articolo. Se un feed contiene il testo integrale (per esempio in <code>content:encoded</code>), viene usato solo per trovare un’immagine principale; non viene mostrato, salvato né usato per creare un sommario.</li>
-    <li>Non riscriviamo titoli né sommari. I sommari possono essere abbreviati a una lunghezza fissa e l’HTML viene rimosso. Se preferite che non mostriamo le miniature del vostro sito, o che non abbreviamo i vostri sommari, fatecelo sapere.</li>
-    <li>Nessuna pubblicità viene sovrapposta alle pagine dei vostri articoli. Gli annunci compaiono solo come righe pubblicitarie native separate all’interno dell’elenco degli articoli.</li>
+    <li>Il dispositivo dell’utente recupera il feed RSS direttamente da ciascun editore. Non raccogliamo né ridistribuiamo mai articoli sui nostri server.</li>
+    <li>Mostriamo il nome della testata, il titolo, la data e l’ora, il sommario e l’immagine inclusi nel feed RSS. Il testo dell’articolo non viene mostrato né conservato; toccando una voce si apre la pagina dell’articolo sul sito dell’editore.</li>
+    <li>Non riscriviamo titoli né sommari. Non sovrapponiamo pubblicità alle pagine degli articoli.</li>
+    <li>L’aggiornamento automatico viene eseguito al massimo una volta all’ora. Se le indicazioni relative al vostro feed RSS specificano un intervallo di recupero, lo rispettiamo.</li>
   </ul>
 
-  <h2>Con quale frequenza recuperiamo i feed</h2>
-  <ul>
-    <li>L’aggiornamento automatico viene eseguito al massimo una volta all’ora per feed. Se il vostro feed o sito richiede un intervallo più lungo, lo rispettiamo.</li>
-    <li>L’app si identifica con uno User-Agent nel formato seguente (la versione è quella dell’app). La pagina a cui rimanda è quella giapponese, che contiene un collegamento alla pagina in inglese.</li>
-  </ul>
+  <h2>Identificazione delle nostre richieste (User-Agent)</h2>
+  <p>Quando recupera l’RSS, l’app invia uno User-Agent nel formato seguente (la parte della versione è la versione dell’app).</p>
   <p class="box"><code>Sukidane/1.0.0 (+https://mayudama.app/sukidane/media/)</code></p>
+  <p>Se non è possibile ottenere la versione dell’app, lo User-Agent è <code>Sukidane/1.0 (+https://mayudama.app/sukidane/media/)</code>. Usatelo per identificare l’app nei registri di accesso e per le richieste relative agli intervalli di recupero o alle limitazioni di accesso. Potete inviarci queste richieste all’indirizzo indicato qui sotto.</p>
 
-  <h2>Chiedere l’inserimento o la rimozione</h2>
+  <h2>Rimozione dai consigliati e altre richieste</h2>
   <div class="box">
-    <p style="margin:0">Per essere aggiunti al catalogo integrato nell’app, o per farne rimuovere il vostro feed, scriveteci indicando il nome del sito e l’URL del feed. Le richieste di rimozione vengono applicate nel successivo aggiornamento dell’app (di solito entro 14 giorni). Dopo tale aggiornamento, il vostro feed non comparirà più tra i consigli dell’app.</p>
+    <p style="margin:0">Se non desiderate comparire tra i siti consigliati, o avete richieste su come vengono mostrati i vostri contenuti o sulla frequenza con cui li recuperiamo, scriveteci all’indirizzo qui sotto. Dopo aver verificato, provvederemo tempestivamente con il successivo aggiornamento dell’app.</p>
     <p style="margin:12px 0 0"><strong>Contatto:</strong> sukidane-support@mayudama.app<br>
-    Indicate il nome del sito nell’oggetto.</p>
+    È utile che l’oggetto includa “掲載について” (informazioni sull’inserimento) e il nome della vostra testata.</p>
   </div>
-  <p>I lettori che già seguono il vostro feed, o che lo aggiungono personalmente tramite URL, continueranno a riceverlo; è una scelta del lettore, come in qualsiasi lettore RSS.</p>
+  <p>Precisiamo che, quando un utente registra personalmente l’URL di un feed RSS per leggerlo, si tratta di un uso personale da parte dell’utente stesso, come con qualsiasi lettore RSS.</p>
 
   <footer><a href="../../../">Home di Mayudama Factory</a> / <a href="../privacy/">Informativa sulla privacy di Sukidane</a> / <a href="../../media/">日本語</a> / <a href="../../en/media/">English</a> / <a href="../support/">Assistenza</a></footer>
 </main>

@@ -22,30 +22,28 @@
   <h1>Sukidane — für Medienanbieter</h1>
   <p class="meta">Über die RSS-Reader-App &bdquo;Sukidane&ldquo; / Mayudama Factory ／ <a href="../../media/">日本語</a> ／ <a href="../../en/media/">English</a></p>
 
-  <p>Sukidane ist ein RSS-Reader, der auf dem Gerät der Leserinnen und Leser läuft. Es gibt keinen Sukidane-Server: Die App ruft Feeds direkt vom Gerät der Lesenden ab und behält das, was sie speichert, auf diesem Gerät (und, wenn die Synchronisierung eingeschaltet ist, im eigenen Google Drive der Lesenden).</p>
+  <p>Sukidane ist ein RSS-Reader, mit dem Nutzerinnen und Nutzer die von Medien veröffentlichten RSS-Feeds abonnieren und auf ihrem eigenen Gerät lesen. Um neuen Nutzern den Einstieg zu erleichtern, enthält die App eine Liste empfohlener Websites, die zeigt: &bdquo;Den RSS-Feed dieser Website kannst du hier lesen.&ldquo;</p>
 
-  <h2>Was die App anzeigt</h2>
+  <h2>Wie die App mit Ihren Inhalten umgeht</h2>
   <ul>
-    <li>Überschrift, kurze Zusammenfassung und Vorschaubild aus Ihrem öffentlichen RSS-/Atom-Feed, immer mit dem Namen und dem Symbol Ihrer Website. Ein Antippen öffnet den Originalartikel auf Ihrer Website.</li>
-    <li>Wir zeigen und speichern niemals den vollständigen Text eines Artikels. Enthält ein Feed den Volltext (zum Beispiel in <code>content:encoded</code>), wird er nur verwendet, um ein Aufmacherbild zu finden; er wird nicht angezeigt, nicht gespeichert und nicht zum Erstellen einer Zusammenfassung verwendet.</li>
-    <li>Wir schreiben Überschriften und Zusammenfassungen nicht um. Zusammenfassungen können auf eine feste Länge gekürzt werden, und HTML wird entfernt. Wenn Sie möchten, dass wir keine Vorschaubilder Ihrer Website anzeigen oder Ihre Zusammenfassungen nicht kürzen, teilen Sie es uns einfach mit.</li>
-    <li>Über Ihren Artikelseiten wird keine Werbung eingeblendet. Werbung erscheint nur als separate native Anzeigenzeilen innerhalb der Artikelliste.</li>
+    <li>Das Gerät der Lesenden ruft die RSS-Feeds direkt bei den jeweiligen Anbietern ab. Wir sammeln keine Artikel auf eigenen Servern und verbreiten sie nicht weiter.</li>
+    <li>Angezeigt werden Medienname, Überschrift, Datum und Uhrzeit, Zusammenfassung und Bild, die im RSS-Feed enthalten sind. Der Artikeltext wird weder angezeigt noch gespeichert; ein Antippen öffnet die Artikelseite auf der Website des Anbieters.</li>
+    <li>Wir schreiben Überschriften und Zusammenfassungen nicht um. Wir blenden keine Werbung über Artikelseiten ein.</li>
+    <li>Das automatische Aktualisieren läuft höchstens einmal pro Stunde. Wenn Ihre RSS-Bedingungen ein Abrufintervall vorgeben, halten wir uns daran.</li>
   </ul>
 
-  <h2>Wie oft wir abrufen</h2>
-  <ul>
-    <li>Das automatische Aktualisieren läuft je Feed höchstens einmal pro Stunde. Wenn Ihr Feed oder Ihre Website ein längeres Intervall verlangt, halten wir uns daran.</li>
-    <li>Die App identifiziert sich mit einem User-Agent der unten stehenden Form (die Version ist die App-Version). Die Seite, auf die er verweist, ist die japanische Seite, die auf die englische Seite verlinkt.</li>
-  </ul>
+  <h2>Kennung unserer Anfragen (User-Agent)</h2>
+  <p>Beim Abrufen von RSS-Feeds sendet die App einen User-Agent der folgenden Form (der Versionsteil ist die App-Version).</p>
   <p class="box"><code>Sukidane/1.0.0 (+https://mayudama.app/sukidane/media/)</code></p>
+  <p>Lässt sich die App-Version nicht ermitteln, lautet er <code>Sukidane/1.0 (+https://mayudama.app/sukidane/media/)</code>. Bitte nutzen Sie ihn, um die App in Ihren Zugriffsprotokollen zu erkennen, sowie als Bezug bei Anliegen zu Abrufintervallen oder Zugriffsbeschränkungen. Solche Anliegen nehmen wir unter dem unten genannten Kontakt entgegen.</p>
 
-  <h2>Aufnahme oder Entfernung beantragen</h2>
+  <h2>Entfernung aus den Empfehlungen und andere Anliegen</h2>
   <div class="box">
-    <p style="margin:0">Um in den integrierten Katalog der App aufgenommen zu werden oder Ihren Feed daraus entfernen zu lassen, schreiben Sie uns mit dem Namen Ihrer Website und der Feed-URL. Anträge auf Entfernung werden mit dem nächsten App-Update umgesetzt (in der Regel innerhalb von 14 Tagen). Danach erscheint Ihr Feed nicht mehr in den Empfehlungen der App.</p>
+    <p style="margin:0">Wenn Sie nicht in den Empfehlungen geführt werden möchten oder Anliegen dazu haben, wie Ihre Inhalte angezeigt oder wie oft sie abgerufen werden, schreiben Sie uns bitte an die unten genannte Adresse. Nach Prüfung kümmern wir uns zügig mit dem nächsten App-Update darum.</p>
     <p style="margin:12px 0 0"><strong>Kontakt:</strong> sukidane-support@mayudama.app<br>
-    Bitte geben Sie den Namen der Website in der Betreffzeile an.</p>
+    Es hilft uns, wenn die Betreffzeile &bdquo;掲載について&ldquo; (betrifft die Listung) und den Namen Ihres Mediums enthält.</p>
   </div>
-  <p>Lesende, die Ihrem Feed bereits folgen oder ihn selbst per URL hinzufügen, erhalten ihn weiterhin; das ist, wie bei jedem RSS-Reader, deren eigene Entscheidung.</p>
+  <p>Wenn Nutzerinnen und Nutzer selbst eine RSS-URL eintragen und den Feed lesen, handelt es sich &ndash; wie bei jedem RSS-Reader &ndash; um ihre eigene Nutzung.</p>
 
   <footer><a href="../../../">Startseite von Mayudama Factory</a> / <a href="../privacy/">Datenschutzerklärung von Sukidane</a> / <a href="../../media/">日本語</a> / <a href="../../en/media/">English</a> / <a href="../support/">Support</a></footer>
 </main>

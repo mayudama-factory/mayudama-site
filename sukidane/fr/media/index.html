@@ -22,30 +22,28 @@
   <h1>Sukidane — pour les éditeurs</h1>
   <p class="meta">À propos de l’application de lecteur RSS « Sukidane » / Mayudama Factory / <a href="../../media/">日本語</a> ／ <a href="../../en/media/">English</a></p>
 
-  <p>Sukidane est un lecteur RSS qui fonctionne sur l’appareil du lecteur. Il n’existe pas de serveur Sukidane : l’application récupère les flux directement depuis l’appareil du lecteur et conserve sur cet appareil ce qu’elle enregistre (ainsi que, si le lecteur active la synchronisation, dans son propre Google Drive).</p>
+  <p>Sukidane est un lecteur RSS qui permet aux utilisateurs de s’abonner aux flux RSS publiés par les médias et de les lire sur leurs propres appareils. Pour aider les nouveaux utilisateurs à démarrer, l’application propose une liste de sites recommandés qui leur indique « vous pouvez lire le flux RSS de ce site ».</p>
 
-  <h2>Ce que l’application affiche</h2>
+  <h2>Comment l’application traite vos contenus</h2>
   <ul>
-    <li>Le titre, un court résumé et une vignette issus de votre flux RSS/Atom public, toujours affichés avec le nom et l’icône de votre site. Toucher un élément ouvre l’article d’origine sur votre site.</li>
-    <li>Nous n’affichons ni ne conservons jamais le texte intégral d’un article. Si un flux contient le texte intégral (par exemple dans <code>content:encoded</code>), il sert uniquement à trouver une image principale ; il n’est ni affiché, ni enregistré, ni utilisé pour composer un résumé.</li>
-    <li>Nous ne réécrivons ni les titres ni les résumés. Les résumés peuvent être raccourcis à une longueur fixe, et le HTML est supprimé. Si vous préférez que nous n’affichions pas de vignettes provenant de votre site, ou que nous ne raccourcissions pas vos résumés, il suffit de nous le faire savoir.</li>
-    <li>Aucune publicité n’est placée par-dessus les pages de vos articles. Les publicités apparaissent uniquement sous forme de lignes publicitaires natives distinctes dans la liste des articles.</li>
+    <li>L’appareil du lecteur récupère les flux RSS directement auprès de chaque éditeur. Nous ne collectons ni ne redistribuons jamais d’articles sur nos serveurs.</li>
+    <li>Nous affichons le nom du média, le titre, la date et l’heure, le résumé et l’image figurant dans le flux RSS. Le corps de l’article n’est ni affiché ni conservé ; toucher un élément ouvre la page de l’article sur le site de l’éditeur.</li>
+    <li>Nous ne réécrivons ni les titres ni les résumés. Nous ne plaçons pas de publicité par-dessus les pages des articles.</li>
+    <li>L’actualisation automatique a lieu au maximum une fois par heure. Si vos conditions d’utilisation RSS fixent un intervalle de récupération, nous le respectons.</li>
   </ul>
 
-  <h2>Fréquence de récupération</h2>
-  <ul>
-    <li>L’actualisation automatique a lieu au maximum une fois par heure pour chaque flux. Si votre flux ou votre site demande un intervalle plus long, nous le respectons.</li>
-    <li>L’application s’identifie avec un User-Agent de la forme ci-dessous (la version est celle de l’application). La page vers laquelle il renvoie est la page japonaise, qui contient un lien vers la page en anglais.</li>
-  </ul>
+  <h2>Identification de nos requêtes (User-Agent)</h2>
+  <p>Lors de la récupération d’un flux RSS, l’application envoie un User-Agent de la forme suivante (la partie version est la version de l’application).</p>
   <p class="box"><code>Sukidane/1.0.0 (+https://mayudama.app/sukidane/media/)</code></p>
+  <p>Si la version de l’application ne peut pas être obtenue, le User-Agent est <code>Sukidane/1.0 (+https://mayudama.app/sukidane/media/)</code>. Vous pouvez l’utiliser pour identifier l’application dans vos journaux d’accès et pour vos demandes concernant les intervalles de récupération ou les restrictions d’accès. Nous recevons ces demandes à l’adresse ci-dessous.</p>
 
-  <h2>Demander un référencement ou un retrait</h2>
+  <h2>Retrait des recommandations et autres demandes</h2>
   <div class="box">
-    <p style="margin:0">Pour être ajouté au catalogue intégré de l’application, ou pour en faire retirer votre flux, écrivez-nous en indiquant le nom de votre site et l’URL du flux. Les demandes de retrait sont appliquées dans la mise à jour suivante de l’application (généralement sous 14 jours). Ensuite, votre flux n’apparaît plus dans les recommandations de l’application.</p>
+    <p style="margin:0">Si vous ne souhaitez pas figurer dans les recommandations, ou si vous avez des demandes concernant l’affichage de vos contenus ou la fréquence à laquelle nous les récupérons, veuillez nous contacter à l’adresse ci-dessous. Après vérification, nous y donnerons suite rapidement dans la prochaine mise à jour de l’application.</p>
     <p style="margin:12px 0 0"><strong>Contact :</strong> sukidane-support@mayudama.app<br>
-    Veuillez indiquer le nom du site dans l’objet du message.</p>
+    Il est utile que l’objet du message comporte « 掲載について » (au sujet du référencement) et le nom de votre média.</p>
   </div>
-  <p>Les lecteurs qui suivent déjà votre flux, ou qui l’ajoutent eux-mêmes par son URL, continueront de le recevoir ; c’est le choix du lecteur, comme avec tout lecteur RSS.</p>
+  <p>À noter : lorsqu’un utilisateur enregistre lui-même l’URL d’un flux RSS pour le lire, il s’agit, comme avec tout lecteur RSS, d’un usage qui lui est propre.</p>
 
   <footer><a href="../../../">Accueil de Mayudama Factory</a> / <a href="../privacy/">Politique de confidentialité de Sukidane</a> / <a href="../../media/">日本語</a> / <a href="../../en/media/">English</a> / <a href="../support/">Assistance</a></footer>
 </main>

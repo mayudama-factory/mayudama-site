@@ -22,30 +22,28 @@
   <h1>Sukidane — for publishers</h1>
   <p class="meta">About the RSS reader app &ldquo;Sukidane&rdquo; / Mayudama Factory ／ <a href="../../media/">日本語</a></p>
 
-  <p>Sukidane is an RSS reader that runs on the reader's own device. There is no Sukidane server: the app fetches feeds directly from the reader's device and keeps what it saves on that device (and, if the reader turns on sync, in the reader's own Google Drive).</p>
+  <p>Sukidane is an RSS reader with which users subscribe to the RSS feeds that media publish and read them on their own devices. To help new users get started, the app has a list of recommended sites telling them &ldquo;you can read this site&rsquo;s RSS&rdquo;.</p>
 
-  <h2>What the app shows</h2>
+  <h2>How the app handles your content</h2>
   <ul>
-    <li>The headline, a short summary and a thumbnail image from your public RSS/Atom feed, always shown with your site name and site icon. Tapping an item opens the original article on your site.</li>
-    <li>We never display or store the full text of an article. If a feed contains full text (for example in <code>content:encoded</code>), it is used only to find a lead image; it is not shown, saved or used to build a summary.</li>
-    <li>We do not rewrite headlines or summaries. Summaries may be shortened to a fixed length, and HTML is removed. If you would prefer that we not show thumbnails from your site, or not shorten your summaries, just let us know.</li>
-    <li>No advertising is placed on top of your article pages. Ads appear only as separate native ad rows inside the article list.</li>
+    <li>The reader&rsquo;s device fetches RSS directly from each publisher. We never collect or redistribute articles on our servers.</li>
+    <li>What we show is the media name, headline, date and time, summary and image included in the RSS feed. The article body is not displayed or stored; tapping an item opens the article page on the publisher&rsquo;s site.</li>
+    <li>We do not rewrite headlines or summaries. We do not place ads on top of article pages.</li>
+    <li>Automatic refresh runs at most once per hour. If your RSS terms specify a fetch interval, we follow it.</li>
   </ul>
 
-  <h2>How often we fetch</h2>
-  <ul>
-    <li>Automatic refresh runs at most once per hour per feed. If your feed or site asks for a longer interval, we follow it.</li>
-    <li>The app identifies itself with a User-Agent of the form below (the version is the app version). The page it points to is the Japanese page, which links to this English page.</li>
-  </ul>
+  <h2>Identifying our requests (User-Agent)</h2>
+  <p>When fetching RSS, the app sends a User-Agent of the following form (the version part is the app version).</p>
   <p class="box"><code>Sukidane/1.0.0 (+https://mayudama.app/sukidane/media/)</code></p>
+  <p>If the app version cannot be obtained, it is <code>Sukidane/1.0 (+https://mayudama.app/sukidane/media/)</code>. Please use it to identify the app in your access logs and for requests about fetch intervals or access limits. We accept such requests at the contact below.</p>
 
-  <h2>Ask to be listed, or removed</h2>
+  <h2>Removal from the recommendations, and other requests</h2>
   <div class="box">
-    <p style="margin:0">To be added to the app's built-in catalog, or to have your feed removed from it, write to us with your site name and feed URL. Removal requests are applied in the next app update (usually within 14 days). After that, your feed no longer appears in the app's recommendations.</p>
+    <p style="margin:0">If you do not want to be listed in the recommendations, or have requests about how your content is shown or how often we fetch it, please contact us at the address below. After checking, we will act on it promptly in the next app update.</p>
     <p style="margin:12px 0 0"><strong>Contact:</strong> sukidane-support@mayudama.app<br>
-    Please include the site name in the subject line.</p>
+    It helps if the subject line includes &ldquo;掲載について&rdquo; (about listing) and the name of your media.</p>
   </div>
-  <p>Readers who already follow your feed, or who add it themselves by URL, will continue to receive it; that is the reader's own choice, as with any RSS reader.</p>
+  <p>Note that users who register an RSS URL themselves and read it do so as their own use, as with any RSS reader.</p>
 
   <footer><a href="../../../">Mayudama Factory home</a> / <a href="../privacy/">Sukidane Privacy Policy</a> / <a href="../../media/">日本語のページ</a> / <a href="../support/">Support</a></footer>
 </main>

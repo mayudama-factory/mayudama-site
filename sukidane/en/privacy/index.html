@@ -39,6 +39,7 @@
     <li>Titles, summaries, image URLs, and publication times of fetched articles (not deleted automatically by default; in Settings you can delete articles older than 90 days, 180 days, or 1 year automatically; bookmarked articles are kept)</li>
     <li>Read records and bookmarks</li>
     <li>Records of articles you opened (reading history): for articles you tapped to open in the App, the URL, title, summary, site name, the time opened, and where it was opened (Home, preview, bookmarks, search, or Picks). The article body is not stored. Entries older than 180 days are deleted automatically. In Settings &gt; Reading history you can delete entries one by one or all at once</li>
+    <li>Records of articles you marked &ldquo;Not interested&rdquo; in Picks (article URL, title, summary, site name, and the date and time), and the order of articles in Picks</li>
     <li>Keyword filters and settings such as display and refresh options</li>
     <li>Site icons</li>
     <li>If you turn on sync, information used to renew Google authorization quietly (Android: the email address of the Google account you signed in with. iOS and Mac: Google authorization information, a refresh token. See Section 4)</li>
@@ -64,10 +65,10 @@
     <li>Read records (individual reads and &ldquo;mark all as read&rdquo;; about the last 90 days; shortened to 60 or 30 days if the file grows large)</li>
     <li>Reading history (article URL, title, summary, site name, time opened, and where it was opened). The device keeps 180 days, but only about the last 90 days are saved to Drive (the same period as read records; shortened if the file grows large). This lets other devices choose Picks articles from the same history</li>
     <li>Articles you marked &ldquo;Not interested&rdquo; in Picks (article URL, title, summary, site name, and the date and time; about the last 180 days)</li>
-    <li>The order of articles in Picks (the last 6 sets: the time each set was created, a code identifying the device that created it, a value identifying each article, and its position, so that your other devices show the same articles)</li>
-    <li>Some settings included in sync (article display format, mark as read on scroll, confirmation for &ldquo;mark all as read&rdquo;, and the action when removing a bookmark, and how unread counts are shown)</li>
+    <li>The order of articles in Picks (the last 6 sets: the time each set was created, a code identifying the device that created it, the version of the selection method, an identifier made from each article&rsquo;s URL, and its position, so that your other devices show the same articles)</li>
+    <li>Some settings included in sync (article display format &mdash; the default, &ldquo;All&rdquo; and bookmarks &mdash; mark as read on scroll, confirmation for &ldquo;mark all as read&rdquo;, the action when removing a bookmark, showing unread counts, and sharing read status between Picks and categories)</li>
   </ul>
-  <p>The following is not saved to Drive: fetched articles themselves (titles, summaries, images; except bookmarked articles), site icons, Picks analysis results (the numeric vectors describing articles) and the checkmarks on Picks articles, notification settings (including &ldquo;always notify&rdquo; sites), per-device settings such as auto refresh, theme, text size, and swipe actions, and ad or purchase status.</p>
+  <p>The following is not saved to Drive: fetched articles themselves (titles, summaries, images; except bookmarked articles), site icons, Picks analysis results (the numeric vectors describing articles), the reasons articles were chosen, the checkmarks on Picks articles, notification settings (including &ldquo;always notify&rdquo; sites), per-device settings such as auto refresh, theme, text size, and swipe actions, and ad or purchase status.</p>
   <p>We commit to the following.</p>
   <ul>
     <li>The only permission used is access to the App&rsquo;s own data folder (drive.appdata). The App does not read or change any other file in your Drive. The app data folder is not shown in the Drive interface.</li>
@@ -84,8 +85,9 @@
     <li>To deliver ads, measure results, and prevent fraud, the advertising SDK collects the advertising ID (the Android advertising ID or the iOS identifier for advertisers, IDFA), device information (model, OS version, language, and so on), IP address (which may be used to estimate approximate location), how you interact with ads (views, taps, and so on), and information about the operation of the SDK and the App, and sends it to Google. This information does not reach our servers (we have none).</li>
     <li>How this information is handled is governed by <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>. You can see how Google uses data for ads <a href="https://policies.google.com/technologies/partner-sites">here</a>.</li>
     <li>On Android, you can delete your advertising ID or opt out of personalized ads in your device settings (Settings &gt; Google &gt; Ads).</li>
-    <li>On iOS, the App may ask for permission to track you at launch, using Apple&rsquo;s App Tracking Transparency. Only if you allow it does the advertising SDK use the identifier for advertisers (IDFA) to personalize ads and measure results. If you do not allow it, ads are still shown, but the identifier is not used and ads are not personalized. You can change this at any time in the device&rsquo;s Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
-    <li>For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, a consent prompt from Google&rsquo;s consent management platform (UMP) is shown before ads are loaded. You can review your choices in Settings &gt; &ldquo;Privacy settings (ads)&rdquo;. For residents of these regions, see also Section 13. For U.S. residents, see Section 9. For information for other countries and regions, see Sections 15&ndash;22.</li>
+    <li>On iOS, the App may ask for permission to track you at launch, using Apple&rsquo;s App Tracking Transparency. Only if you allow it does the advertising SDK use the identifier for advertisers (IDFA) to personalize ads and measure results (in the countries and regions in the next item, ads are not personalized even if you allow it). If you do not allow it, ads are still shown, but the identifier is not used and ads are not personalized. You can change this at any time in the device&rsquo;s Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+    <li>For users in countries and regions <strong>other than</strong> Japan, the United States, the European Economic Area (EEA), the United Kingdom and Switzerland (for example Canada, Korea, Taiwan, Hong Kong, Macao, Singapore, Brazil and Mexico), we show non-personalized ads. The country is that of your store account (on iOS, the App Store storefront country; on Android, the country in your Google Play billing settings), and if we cannot tell, we show non-personalized ads. Even with non-personalized ads, the information above is sent to Google to deliver ads, measure results and prevent fraud.</li>
+    <li>For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, a consent prompt from Google&rsquo;s consent management platform (UMP) is shown before ads are loaded. You can review your choices in Settings &gt; &ldquo;Privacy settings (ads)&rdquo;. For residents of these regions, see also Section 13. For U.S. residents, see Section 9. For information for other countries and regions, see Sections 15&ndash;21.</li>
     <li>Data saved by sync (Section 4) is not used to deliver ads.</li>
   </ul>
 
@@ -99,6 +101,7 @@
   <h2>8. Disclosure to third parties</h2>
   <p>We do not provide your information to third parties except as required by law. As described in Section 5, however, the advertising SDK (Google AdMob) sends some information to Google in order to deliver ads.</p>
 
+  <h2>Children&rsquo;s use</h2>
   <p>The App is not intended for children under 13.</p>
 
   <h2>9. Information for U.S. residents (CCPA/CPRA and other U.S. state privacy laws)</h2>
@@ -114,7 +117,7 @@
 
   <h2>10. Deleting information</h2>
   <ul>
-    <li>Information on your device: deleted when you uninstall the App (on Mac, the App&rsquo;s data may remain on your Mac after the App is deleted). You can also delete articles from Settings (manual article deletion).</li>
+    <li>Information on your device: deleted when you uninstall the App (on Mac, the App&rsquo;s data may remain on your Mac after the App is deleted). You can also delete articles from &ldquo;Delete articles manually&rdquo; in Settings.</li>
     <li>Reading history: in Settings &gt; &ldquo;Reading history&rdquo; you can delete entries one by one or all at once. Deleted articles are also removed from how Picks chooses. If sync is on, the deletion is reflected on your other devices through sync.</li>
     <li>Sync data on Google Drive: as described in Section 4, delete it with &ldquo;Stop syncing&rdquo; &gt; &ldquo;Also delete the data on Drive&rdquo; in the App, or from your Google account settings.</li>
     <li>The App has no user accounts managed by us. For any other deletion request, please email us at the address below.</li>
@@ -123,11 +126,15 @@
   <h2>11. Changes to this policy</h2>
   <p>We may change this policy as needed. When we do, we will publish the change on this page and update the date.</p>
   <ul>
-    <li><mark>[Month Day]</mark>, 2026: Added information for residents of Korea, Brazil, Mexico, Taiwan, Hong Kong, Macao, Singapore and Malaysia (sections 15&ndash;22). We also updated the description of what is synced to Google Drive to match the current app (&ldquo;Not interested&rdquo; marks and article order in Picks, and the unread count setting).</li>
+    <li><mark>[Month Day]</mark>, 2026: Added information for residents of Korea, Brazil, Mexico, Taiwan, Hong Kong, Macao and Singapore (sections 15&ndash;21). Stated that we show non-personalized ads outside Japan, the United States, the EEA, the United Kingdom and Switzerland (section 5).</li>
+    <li>December 12, 2026: Corrected the description of the information stored on the device and synced to Google Drive to match how the App actually works. Articles marked &ldquo;Not interested&rdquo; in Picks and the order of articles in Picks are synced (the earlier statement that the record of recommended articles is not saved to Drive was wrong). Also stated that the synced settings include showing unread counts, sharing read status between Picks and categories, and the display format for &ldquo;All&rdquo; and bookmarks.</li>
     <li>November 9, 2026: Added Section 14 for residents of Canada (how Canadian privacy law applies, Quebec, your rights, and where to complain).</li>
     <li>November 8, 2026: Added Section 13 for residents of the EEA, the United Kingdom, and Switzerland (controller, purposes and legal bases, recipients and international transfers, retention, your rights, supervisory authorities, and automated decision-making), and added a reference to it in Section 5.</li>
     <li>October 28, 2026: With Google Drive sync now available in the Mac version, revised the note on the Mac version at the top and added that the Mac version also stores the sync authorization information in the Keychain. Revised the description of the Keychain items removed when the App is reinstalled to match how the App actually works (including the iOS version). Added that, in the Mac version, data on the device may be included in Mac backups and may remain after the App is deleted. Also added the Mac built-in browser and the in-app web view used with &ldquo;Open in the preview pane&rdquo; to how articles are opened.</li>
-    <li>October 23, 2026: The feature previously named &ldquo;For You&rdquo; is now named &ldquo;Picks&rdquo; on screen (the content is unchanged). Published this English version, translated from the Japanese policy, with a section for U.S. residents (Section 9). It reflects the same content as the Japanese policy updated on the same day: the iOS advertising identifier and tracking permission, the in-app browser, background refresh, the list of synced items, the information stored on the device to renew the sync authorization (Android: email address; iOS: Keychain authorization information), and the retention periods of reading history (device: 180 days; Drive: about 90 days).</li>
+    <li>October 23, 2026: The feature previously named &ldquo;For You&rdquo; is now named &ldquo;Picks&rdquo; on screen (the content is unchanged). Published this English version, translated from the Japanese policy, with a section for U.S. residents (Section 9). It reflects the same content as the Japanese policy updated on the same day: the iOS advertising identifier and tracking permission, the in-app browser, background refresh, the list of synced items, the information stored on the device to renew the sync authorization (Android: email address; iOS: Keychain authorization information), and the retention periods of reading history (device: 180 days; Drive: about 90 days). Also changed the covered operating systems to Android, iOS and Mac. (The earlier statement that the information for renewing sync authorization was stored &ldquo;to be shown on the settings screen&rdquo; was wrong.)</li>
+    <li>October 18, 2026: With the new feature &ldquo;Picks&rdquo; (then named &ldquo;For You&rdquo;), added reading history (storage on the device, sync, deletion) and how recommended articles are chosen on the device.</li>
+    <li>October 16, 2026: With the introduction of the ad service Google AdMob, revised the descriptions of advertising and disclosure to third parties.</li>
+    <li>October 15, 2026: Updated the description of advertising to match the current version. Added explanations of the information stored on the device, what is synced and how to revoke it, article fetching, and deleting information.</li>
   </ul>
 
   <h2>12. Contact</h2>
@@ -151,7 +158,7 @@
     <li><strong>Your rights.</strong> You have the right to access, correct, and delete the personal information we hold about you, to restrict its processing, and to receive it in a portable format. You can withdraw your consent at any time; this does not affect the lawfulness of processing before the withdrawal. To change or withdraw your consent for ads, go to Settings &gt; &ldquo;Privacy settings (ads)&rdquo; in the App. You can review and delete the information on your device and in your Google Drive yourself (Section 10). To make a request, email us at the address above. We will normally respond within one month of receiving your request.</li>
     <li><strong>Right to object.</strong> You may object at any time to processing based on our legitimate interests (Art. 6(1)(f)).</li>
     <li><strong>Complaints.</strong> You have the right to lodge a complaint with a supervisory authority, in particular in the country where you live or work, or where you believe a violation occurred. See the <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">list of EEA authorities</a>; in the UK, the Information Commissioner&rsquo;s Office (<a href="https://ico.org.uk/make-a-complaint/">ICO</a>); in Switzerland, the Federal Data Protection and Information Commissioner (<a href="https://www.edoeb.admin.ch/">FDPIC</a>).</li>
-    <li><strong>Whether you must provide information.</strong> You are not required by law or by contract to provide any information to us. You can use every feature of the App without consenting to personalized ads (you may see non-personalized or limited ads). We cannot reply to you without your email address.</li>
+    <li><strong>Whether you must provide information.</strong> You are not required by law or by contract to provide any information to us. You can use every feature of the App even if you do not consent to ads (ads may be non-personalized or limited). We cannot reply to you without your email address.</li>
     <li><strong>Automated decision-making.</strong> We do not make decisions based solely on automated processing, including profiling, that produce legal or similarly significant effects. Picks (Section 3-2) only chooses and orders recommended articles on your device, and the results are not sent to us or to anyone else.</li>
   </ul>
 
@@ -159,7 +166,7 @@
   <p>This section applies to residents of Canada and supplements the rest of this policy. We are based in Japan, have no presence in Canada, and, as described in Section 1, operate no servers. The only personal information we receive from you is the email you send us (Section 7).</p>
   <ul>
     <li><strong>How Canadian law applies.</strong> The federal Personal Information Protection and Electronic Documents Act (PIPEDA) applies to organizations that collect, use, or disclose personal information in the course of commercial activities. Whether it applies to an organization outside Canada is decided case by case (according to the Office of the Privacy Commissioner of Canada, the OPC). Whether or not it applies, we handle information as this policy describes, in line with the ten PIPEDA principles: accountability, identifying purposes, consent, limiting collection, limiting use, disclosure, and retention, accuracy, safeguards, openness, individual access, and challenging compliance.</li>
-    <li><strong>Quebec.</strong> Quebec&rsquo;s private-sector privacy law (as amended by Law 25) can also reach organizations outside Quebec: the Commission d&rsquo;acc&egrave;s &agrave; l&rsquo;information (CAI) explains that it applies when such an organization collects, holds, uses, or communicates personal information in the course of its activities in Quebec. We have no presence in Quebec and operate no servers, but in case the law reaches the emails you send us, we publish a contact for privacy questions (Section 12) and will respond to your requests.</li>
+    <li><strong>Quebec.</strong> Quebec&rsquo;s private-sector privacy law (as amended by Law 25) can also reach organizations outside Quebec: the Commission d&rsquo;acc&egrave;s &agrave; l&rsquo;information (CAI) explains that it applies when such an organization collects, holds, uses, or communicates personal information in the course of its activities in Quebec. We have no presence in Quebec and operate no servers, but in case the law reaches the emails you send us, we publish the contact of the person in charge (Section 12) and will respond to your requests.</li>
     <li><strong>Advertising.</strong> We show non-personalized ads to users in Canada. We decide whether you are in Canada by the country of your store account (on iOS, the App Store storefront country; on Android, the country in your Google Play billing settings), and if we cannot tell, we show non-personalized ads. Even non-personalized ads need to deliver the ads, measure their results, and prevent fraud, so the information described in Section 5 (such as your advertising ID, device information, and IP address) is still sent to Google. For how to delete your advertising ID or change the tracking permission on iOS, see Section 5.</li>
     <li><strong>Handling outside Canada.</strong> The emails you send us are received by us in Japan and stored with our email provider, Zoho. Information handled for ads and purchases may be processed by Google and Apple outside Canada, including in the United States (see Sections 8 and 13).</li>
     <li><strong>Your rights.</strong> You may ask us to show you, correct, or delete the information we hold about you, and you may withdraw your consent at any time (if you do, we may be unable to reply to you). Write to the email address in Section 12. We will normally answer within 30 days. You can check and delete the information on your device and in your Drive yourself (Section 10).</li>
@@ -177,6 +184,7 @@
         <tbody>
           <tr><td>Google LLC (contact details in its <a href="https://policies.google.com/privacy">Privacy Policy</a>). Ads in the Android and iOS versions</td><td>The information in section 5 (advertising ID, device information, IP address, ad interactions, SDK and app performance information)</td><td>The United States and other countries where Google has facilities</td><td>Sent over the network when ads are loaded and shown</td><td>Ad delivery, measurement and fraud prevention. Retention follows <a href="https://policies.google.com/technologies/retention">Google&rsquo;s policy</a></td><td>Deleting the advertising ID, or not allowing tracking on iOS, stops use of the advertising ID (ads may then be non-personalized). To stop the transfer of other communication data, stop using the app</td></tr>
           <tr><td>Zoho (email service provider acting on our behalf)</td><td>Email address, message, app and OS versions, device model, etc. (section 7)</td><td><mark>[TO CONFIRM: storage country]</mark></td><td>Stored when we receive your email</td><td>Handling your inquiry. Deleted within 2 years after the inquiry is closed</td><td>You can refuse by not sending an email. We then cannot reply</td></tr>
+          <tr><td>Apple Inc. / Google LLC (contact details in their privacy policies). In-app purchases (buying and restoring Pro)</td><td>Transaction information such as the product and time of purchase, and your store account information (payment details are handled by the store; we do not receive them)</td><td>The United States and other countries where these companies have facilities</td><td>Sent over the network when you buy or restore, and when the purchase status is checked</td><td>Processing and confirming purchases. Retention follows each company&rsquo;s policy</td><td>You can refuse by not buying. Ads are then shown</td></tr>
         </tbody>
       </table>
       </div>
@@ -201,14 +209,16 @@
     <li><strong>Controller and contact</strong>: Mayudama Factory (Japan). Email: sukidane-support@mayudama.app (our channel for personal data matters).</li>
     <li><strong>Purposes and legal bases</strong> (LGPD Art. 7)
       <ul>
-        <li>Ads (Android and iOS; section 5): our legitimate interest in keeping the app available free of charge (Art. 7, IX). Personalization using the iOS advertising identifier takes place only with your permission (consent, Art. 7, I).</li>
+        <li>Ads (Android and iOS; section 5): showing non-personalized ads, measuring results and preventing fraud are based on our legitimate interest in keeping the app available free of charge (Art. 7, IX).</li>
+        <li>In-app purchases (Pro): performance of a contract (Art. 7, V).</li>
         <li>Replying to inquiries (section 7): legitimate interest (Art. 7, IX). Inquiries about purchases are also based on performance of a contract (Art. 7, V).</li>
       </ul>
     </li>
-    <li><strong>Ad personalization</strong>: Ads may be personalized in Brazil. See section 5 for how to stop this.</li>
+    <li><strong>Ad personalization</strong>: We show non-personalized ads in Brazil (section 5).</li>
     <li><strong>International transfer</strong>
       <ul>
         <li>Form and purpose: the ad SDK sends data from your device to Google over the network (ad delivery, measurement, fraud prevention). We receive inquiry emails in Japan and store them with Zoho (to handle them).</li>
+        <li>Purchases: when you buy or restore Pro, the store sends transaction information from your device to Apple or Google (to process and confirm the purchase; retention follows each company&rsquo;s policy).</li>
         <li>Duration: ad data follows <a href="https://policies.google.com/technologies/retention">Google&rsquo;s policy</a>; inquiry emails are kept for no more than 2 years after the inquiry is closed.</li>
         <li>Destination countries: the United States and other countries where Google has facilities, Japan, and <mark>[TO CONFIRM: Zoho storage country]</mark>.</li>
         <li>Sharing and its purpose: we share data with Google for advertising.</li>
@@ -224,16 +234,16 @@
   <h2>17. For residents of Mexico (privacy notice)</h2>
   <p>This section supplements the other sections and serves as the privacy notice (aviso de privacidad) under the Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP, published on March 20, 2025).</p>
   <ul>
-    <li><strong>Identity and address of the controller</strong>: Mayudama Factory, Japan <mark>[TO FILL IN: address]</mark>. Contact: sukidane-support@mayudama.app</li>
+    <li><strong>Identity and address of the controller</strong>: Mayudama Factory. Address: VORT AKIHABARA 4-2F., 1-7-8, KANDASUDACHO, CHIYODA-KU, TOKYO 101-0041, JAPAN. Contact: sukidane-support@mayudama.app</li>
     <li><strong>Personal data processed</strong>: email address, message, app and OS versions, device model, etc. from inquiries (section 7); advertising ID, device information, IP address, ad interactions, and SDK and app performance information collected by the ad SDK (section 5). We process no sensitive personal data.</li>
     <li><strong>Purposes</strong>
       <ul>
         <li>Necessary for the service: answering inquiries, investigating problems, preventing fraud.</li>
-        <li>Based on consent: delivering ads (including personalization) and measuring their performance. If you use the app after reading this notice and do not object, we treat this as consent.</li>
+        <li>Based on consent: delivering ads (non-personalized) and measuring their performance. If you use the app after reading this notice and do not object, we treat this as consent.</li>
       </ul>
     </li>
     <li><strong>Limiting use or disclosure</strong>: On Android you can delete the advertising ID or opt out of personalized ads in device settings; on iOS you can disallow tracking (section 5). For other requests, email the address above.</li>
-    <li><strong>Transfers</strong>: Information is sent to Google LLC (in the United States and elsewhere) for advertising. You can show that you do not consent by using the limiting methods above. Inquiry emails are stored by Zoho, our service provider (a processor relationship, not a transfer).</li>
+    <li><strong>Transfers</strong>: Information is sent to Google LLC (in the United States and elsewhere) for advertising. You can show that you do not consent by using the limiting methods above. When you buy or restore Pro, transaction information is handled by Apple Inc. or Google LLC (in the United States and elsewhere); nothing is sent if you do not buy. Inquiry emails are stored by Zoho, our service provider (a processor relationship, not a transfer).</li>
     <li><strong>ARCO rights (access, rectification, cancellation, objection) and withdrawal of consent</strong>
       <ul>
         <li>Email the address above with: your name and where to send the reply; documents proving your identity (or your representative&rsquo;s authority); the personal data concerned (not needed for access); what you are requesting; for rectification, the changes and supporting documents; and anything that helps us locate the data.</li>
@@ -250,7 +260,7 @@
   <ul>
     <li><strong>Who collects</strong>: Mayudama Factory (Japan; sukidane-support@mayudama.app)</li>
     <li><strong>Purposes and categories</strong>: handling inquiries and investigating problems (the information in section 7); ad delivery, measurement and fraud prevention (the information in section 5).</li>
-    <li><strong>Period, area, recipients and manner of use</strong>: inquiry emails for no more than 2 years after the inquiry is closed; ad data for the period in Google&rsquo;s policy. Area: Japan, the United States and other countries where Google and our service provider handle data. Recipients: us, Google, and our service provider (Zoho). Manner: electronic means.</li>
+    <li><strong>Period, area, recipients and manner of use</strong>: inquiry emails for no more than 2 years after the inquiry is closed; ad data for the period in Google&rsquo;s policy. Area: Japan, the United States and other countries where Google and our service provider handle data. Recipients: us, Google, and our service provider (Zoho); if you buy Pro, Apple or Google (transaction information). Manner: electronic means.</li>
     <li><strong>Rights</strong>: For information we hold, you may request to inquire about and review it, obtain a copy, supplement or correct it, stop its collection, processing or use, and delete it (email the address above). We decide on requests to inquire, review or obtain copies within 15 days in principle, and on other requests within 30 days in principle.</li>
     <li><strong>If you do not provide data</strong>: Providing information is voluntary. Without an email address we cannot reply to inquiries.</li>
   </ul>
@@ -258,7 +268,7 @@
   <h2>19. For residents of Hong Kong</h2>
   <p>This section supplements the other sections in line with the Personal Data (Privacy) Ordinance (PDPO).</p>
   <ul>
-    <li>Providing information is voluntary. Inquiry data is used only to reply and investigate problems, not for direct marketing. Data goes to Google (ads) and our service provider (Zoho).</li>
+    <li>Providing information is voluntary. Inquiry data is used only to reply and investigate problems, not for direct marketing. Data goes to Google (ads) and our service provider (Zoho), and, if you buy Pro, transaction information goes to Apple or Google.</li>
     <li>You may request access to and correction of personal data we hold (sukidane-support@mayudama.app). We respond within 40 days in principle.</li>
     <li>You may also complain to the Office of the Privacy Commissioner for Personal Data (<a href="https://www.pcpd.org.hk">PCPD</a>).</li>
   </ul>
@@ -266,7 +276,7 @@
   <h2>20. For residents of Macao</h2>
   <p>This section supplements the other sections with respect to the Personal Data Protection Act (Law No. 8/2005).</p>
   <ul>
-    <li>The controller is Mayudama Factory (Japan). The purposes are handling inquiries and delivering ads. Recipients are Google (ads) and our service provider (Zoho), and data is handled outside Macao (Japan, the United States and elsewhere). Providing inquiry information is voluntary; without an email address we cannot reply.</li>
+    <li>The controller is Mayudama Factory (Japan). The purposes are handling inquiries and delivering ads. Recipients are Google (ads), our service provider (Zoho), and, if you buy Pro, Apple or Google, and data is handled outside Macao (Japan, the United States and elsewhere). Providing inquiry information is voluntary; without an email address we cannot reply.</li>
     <li>You may request access, correction, erasure and blocking, and object to processing on legitimate grounds (sukidane-support@mayudama.app).</li>
     <li>You may also complain to the Personal Data Protection Bureau (<a href="https://www.dspdp.gov.mo">DSPDP</a>).</li>
   </ul>
@@ -277,17 +287,8 @@
     <li><strong>Data protection contact</strong>: sukidane-support@mayudama.app</li>
     <li>By using the app and sending an inquiry, you are treated as consenting to the collection, use and disclosure of information for the purposes in this policy. You may withdraw consent at any time (we may then be unable to respond).</li>
     <li>You may request access to and correction of personal data we hold. If we cannot respond within 30 days, we will tell you within that period when we will be able to.</li>
-    <li>We handle information outside Singapore (Japan, the United States and elsewhere; sections 5 and 7).</li>
+    <li>We handle information outside Singapore (Japan, the United States and elsewhere; sections 5 and 7; purchases of Pro are handled by Apple or Google).</li>
     <li>Please contact us first with complaints. You may also complain to the Personal Data Protection Commission (<a href="https://www.pdpc.gov.sg">PDPC</a>).</li>
-  </ul>
-
-  <h2>22. For residents of Malaysia</h2>
-  <p>This section supplements the other sections in line with the Personal Data Protection Act 2010 (including the 2024 amendments).</p>
-  <ul>
-    <li><strong>Contact</strong>: Mayudama Factory (sukidane-support@mayudama.app)</li>
-    <li>You may request access to and correction of personal data we hold, withdraw consent, and ask us to limit processing. Where technically feasible, you may also request transfer of your data to another controller (data portability).</li>
-    <li>Providing information is voluntary. Without an email address we cannot reply to inquiries. Ad data is sent to Google and handled outside Malaysia (see section 5 for how to limit it).</li>
-    <li>You may also complain to the Personal Data Protection Commissioner (<a href="https://www.pdp.gov.my">pdp.gov.my</a>).</li>
   </ul>
 
   <footer><a href="../../../">Mayudama Factory home</a> / <a href="../../privacy/">日本語のプライバシーポリシー</a> / <a href="../media/">For publishers</a> / <a href="../support/">Support</a></footer>
